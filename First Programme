@@ -1,0 +1,16 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+int a,b,sum,diff,pro,rat,lar;
+cin>>a>>b;
+sum=a+b;
+diff=a-b;
+pro=a*b;
+rat=a/b;
+if(a>b)
+cout<<sum<<endl<<diff<<endl<<pro<<endl<<rat<<endl<<a;
+else
+cout<<sum<<endl<<diff<<endl<<pro<<endl<<rat<<endl<<b;
+return 0;
+}
